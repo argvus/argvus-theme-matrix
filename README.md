@@ -21,7 +21,8 @@ Official ARGVUS Dark theme, `matrix`, with its Sticky and Spaced variants.
 | Default highlight | `#82FB9C` |
 | GTK color scheme | `prefer-dark` |
 | Package | `argvus-theme-matrix` |
-| Wallpaper | `/usr/share/backgrounds/argvus/abstract/dark/matrix-abstract-dark.jxl` |
+| Default wallpaper | `/usr/share/backgrounds/argvus/abstract/dark/matrix-abstract-dark.jxl` |
+| Additional wallpaper | `/usr/share/backgrounds/argvus/landscape/dark/matrix-landscape-dark.jxl` |
 
 The values above are the ones declared in
 `src/usr/share/argvus/themes/matrix/theme.toml`, the manifest that the

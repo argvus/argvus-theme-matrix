@@ -5,6 +5,7 @@ id = "matrix"
 name = "Matrix"
 category = "dark"
 wallpaper = "/usr/share/backgrounds/argvus/abstract/dark/matrix-abstract-dark.jxl"
+wallpapers = ["/usr/share/backgrounds/argvus/landscape/dark/matrix-landscape-dark.jxl"]
 
 [name_i18n]
 en-US = "Matrix"
